@@ -25,3 +25,5 @@ target = 40
 result = binary_search(arr, target)
 
 print("Element found at index:", result)
+
+# Output: Element found at index 3
