@@ -1,0 +1,8 @@
+Search Insert Position 
+Rotated Sorted Array 
+Peak Element 
+Square Root 
+Koko Eating Bananas 
+Allocate Minimum Pages 
+Aggressive Cows 
+Median of Two Sorted Arrays
